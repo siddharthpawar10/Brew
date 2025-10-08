@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --primary-color: #5d4037;
+  --secondary-color: #a1887f;
+  --accent-color: #8d6e63;
+  --background-color: #f5f0e1;
+  --text-color: #3e2723;
+  --light-text: #f5f0e1;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  color: var(--text-color);
+}
+
+.App {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(135deg, var(--background-color), #fff);
+  position: relative;
+}
+
+.main-content {
+  flex: 1;
+  padding: 0;
+  width: 100%;
+}
